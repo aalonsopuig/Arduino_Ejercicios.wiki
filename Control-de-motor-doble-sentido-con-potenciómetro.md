@@ -1,16 +1,17 @@
-**Objetivo**
+**<u>Objetivo</u>**
 
 Mover un motor DC a ambos sentidos utilizando un potenciómetro para controlar velocidad de giro y sentido.
 
 Para poder alimentar al motor con el control de una placa Arduino, se utilizará el driver de motores L293D
 
+![image](https://github.com/aalonsopuig/Arduino_Ejercicios/assets/57196844/853db931-482a-4394-a6b2-3cc8da2e6677)
 
-**Material necesario**
+**<u>Material necesario</u>**
 
 ![image](https://github.com/aalonsopuig/Arduino_Ejercicios/assets/57196844/ae29f677-5c33-4c4d-808e-7cc0da79c9a5)
 
 
-**Esquema de montaje**
+**<u>Esquema de montaje</u>**
 
 El circuito integrado L293D tiene un modo específico de conectar los pines para controlar motores DC que se muestra a continuación (configuración de la izquierda con cuatro diodos de flyback), donde VCC1 = 5v y VCC2 es la alimentación del motor (VCC1<=VCC2 <=36v). Pondremos 6v:
 
@@ -27,4 +28,4 @@ Se muestran dos canales de osciloscopio en el circuito en los que se puede ver e
 * [Código fuente](https://github.com/aalonsopuig/Arduino_Ejercicios/tree/main/Arduino_control_de_motor_doble_sentido_con_potenciometro)
 * [Simulación TinkerCad](https://www.tinkercad.com/things/eWT9Y2Z9fH7-control-de-motor-doble-sentido-con-potenciometro)
 
-![image](https://github.com/aalonsopuig/Arduino_Ejercicios/assets/57196844/853db931-482a-4394-a6b2-3cc8da2e6677)
+
