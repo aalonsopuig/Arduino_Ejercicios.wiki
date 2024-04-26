@@ -1,5 +1,3 @@
-# LED activado por pulsador
-
 Este ejemplo sencillo muestra cómo leer una entrada digital (Pulsador) y activar una salida digital (LED) en función de la anterior.
 
 * [Código fuente](https://github.com/aalonsopuig/Arduino_Ejercicios/tree/main/Arduino_LED_y_pulsador)
