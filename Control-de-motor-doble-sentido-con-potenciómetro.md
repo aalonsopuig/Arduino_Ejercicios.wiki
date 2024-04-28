@@ -11,8 +11,7 @@ Para poder alimentar al motor con el control de una placa Arduino, se utilizará
 
 * [Código fuente](https://github.com/aalonsopuig/Arduino_Ejercicios/tree/main/Arduino_control_de_motor_doble_sentido_con_potenciometro)
 * [Simulación TinkerCad](https://www.tinkercad.com/things/eWT9Y2Z9fH7-control-de-motor-doble-sentido-con-potenciometro)
-
-
+<BR><BR>
 
 **<u>Material necesario</u>**
 
