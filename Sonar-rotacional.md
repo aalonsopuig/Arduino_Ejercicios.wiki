@@ -1,5 +1,10 @@
 Programa que hace girar un servo con un sensor de ultrasonidos montado sobre él. Por cada grado que gira, el sonar mide la distancia y la envía por el puerto serie para graficarla.
 
+<p align="center">
+  <img src="https://github.com/aalonsopuig/Arduino_Ejercicios/assets/57196844/ad64a790-390b-4e48-9c6c-29fb77f893a7">
+</p>
+
+
 * [Código fuente](https://github.com/aalonsopuig/Arduino_Ejercicios/tree/main/Arduino_sonar_rotacional)
 * [Simulación TinkerCad](https://www.tinkercad.com/things/lNFQGIqOJld-sonar-rotacional)
 
