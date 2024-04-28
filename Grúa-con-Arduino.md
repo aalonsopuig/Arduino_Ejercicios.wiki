@@ -7,5 +7,7 @@ Vamos a montar una grúa con dos servos colocados en configuración pan&tilt. Lo
 * [Simulación TinkerCad](https://www.tinkercad.com/things/aelj4MkMWm2-grua-2-servos)
 * [Vídeo explicativo corto](https://youtube.com/shorts/xqiwwrvN0-8?feature=share)
   
+<p align="center">
+  <img src="https://github.com/aalonsopuig/Arduino_Ejercicios/assets/57196844/031e2a53-a040-41c7-9b94-69aca0189a3b">
+</p>
 
-![Tinkercad_sim](https://github.com/aalonsopuig/Arduino_Ejercicios/assets/57196844/031e2a53-a040-41c7-9b94-69aca0189a3b)
