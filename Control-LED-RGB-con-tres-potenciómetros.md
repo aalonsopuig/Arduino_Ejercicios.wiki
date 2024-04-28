@@ -1,4 +1,11 @@
-Este ejemplo lee tres valores analógicos de tres potenciómetros y genera tres señales PWM para controlar la intensidad de los canales R(Red/rojo), G(Green/verde) y B(Blue/azul) de un led multicolor. Utilizamos la función map para convertir la señal analógica de 10 bits en una de pwm de 8 bits:
+Este ejemplo lee tres valores analógicos de tres potenciómetros y genera tres señales PWM para controlar la intensidad de los canales R(Red/rojo), G(Green/verde) y B(Blue/azul) de un led multicolor. 
+
+<p align="center">
+  <img src="https://github.com/aalonsopuig/Arduino_Ejercicios/assets/57196844/307664ba-f6ea-4a7c-8e57-1c4174a92946">
+</p>
+
+
+Utilizamos la función map para convertir la señal analógica de 10 bits en una de pwm de 8 bits:
 
 ```c++
 IntenR = map(analogRead(pot1),0,1023,0,255);
